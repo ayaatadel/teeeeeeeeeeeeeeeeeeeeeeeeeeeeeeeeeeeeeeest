@@ -1,0 +1,84 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #e0e5ec;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.player {
+  background: #ffffff;
+  padding: 30px;
+  width: 350px;
+  border-radius: 20px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+.song-info h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.song-info p {
+  margin: 5px 0 10px;
+  color: #7a6ee6;
+  font-weight: bold;
+}
+
+.song-info .underline {
+  width: 50px;
+  height: 2px;
+  background-color: #7a6ee6;
+  margin: 0 auto 20px;
+}
+
+.progress-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+.progress-bar input {
+  flex: 1;
+  margin: 0 10px;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.controls button {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.controls .play {
+  background-color: #7a6ee6;
+  color: white;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  font-size: 22px;
+  line-height: 45px;
+  padding: 0;
+}
+
+.volume {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.volume input {
+  width: 100px;
+}
